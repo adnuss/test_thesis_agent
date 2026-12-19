@@ -10,3 +10,10 @@ backend/storage/*
 .DS_Store
 .idea/
 actions-runner/
+
+# 환경변수 및 보안 정보
+.env.*
+.env_*
+!.env.example
+*.pem
+*.key

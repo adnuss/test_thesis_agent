@@ -1,0 +1,28 @@
+[1mdiff --git a/jenkins/docker-compose.yml b/jenkins/docker-compose.yml[m
+[1mindex a98d8e2..cf43595 100644[m
+[1m--- a/jenkins/docker-compose.yml[m
+[1m+++ b/jenkins/docker-compose.yml[m
+[36m@@ -16,7 +16,7 @@[m [mservices:[m
+     user: root[m
+ [m
+     ports:[m
+[31m-      - "127.0.0.1:9090:8080"[m
+[32m+[m[32m      - "0.0.0.0:9090:8080"[m
+ [m
+     environment:[m
+       TZ: Asia/Seoul[m
+[1mdiff --git a/readme2.txt b/readme2.txt[m
+[1mindex 08d26f5..7bee6e9 100644[m
+[1m--- a/readme2.txt[m
+[1m+++ b/readme2.txt[m
+[36m@@ -2,4 +2,7 @@[m
+ Jenkinsfile: github repository 명령어 파일 코드 화면에 보여주세요.[m
+ [m
+ chatgpt 에 아래 명령으로 젠킨스 초기화 비밀번호 키를 확인하여 젠킨스 설치[m
+[31m-젠킨스 서버 비밀번호 cmd 확인 명령문[m
+\ No newline at end of file[m
+[32m+[m[32m젠킨스 서버 비밀번호 cmd 확인 명령문[m
+[32m+[m
+[32m+[m
+[32m+[m[32m산업현장에서 발생하는 안전사고의 주요 위험요인을 분석하고, 인공지능과 데이터 분석 기술을 활용하여 사고를 사전에 예방할 수 있는 효과적인 안전관리 방안을 연구하고자 합니다.[m
+\ No newline at end of file[m
